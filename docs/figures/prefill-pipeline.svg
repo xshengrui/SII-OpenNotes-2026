@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="712" viewBox="0 0 1200 712" font-family="Noto Sans CJK SC, PingFang SC, sans-serif" role="img"><title>两张卡分层计算，分块让第二张卡提前开工</title>
+<rect x="0" y="0" width="1200" height="712" fill="#F5F8FC" rx="20"/>
+<rect x="35" y="36" width="8" height="38" fill="#086c65" rx="3"/>
+<text x="63" y="67" font-size="33" font-weight="700" fill="#12304a" text-anchor="start">两张卡分层计算，分块让第二张卡提前开工</text>
+<text x="60" y="114" font-size="23" font-weight="500" fill="#45647a" text-anchor="start">GPU 0 负责第 1–6 层，GPU 1 负责第 7–12 层。忽略传输，每个小块每阶段用 2 ms。</text>
+<text x="245" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">0</text>
+<path d="M 245 182 L 245 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="388" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">2</text>
+<path d="M 388 182 L 388 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="531" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">4</text>
+<path d="M 531 182 L 531 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="674" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">6</text>
+<path d="M 674 182 L 674 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="817" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">8</text>
+<path d="M 817 182 L 817 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="960" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">10</text>
+<path d="M 960 182 L 960 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="1103" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">12</text>
+<path d="M 1103 182 L 1103 610" stroke="#d4e0ea" stroke-width="1.8" fill="none"/>
+<text x="1138" y="165" font-size="22" font-weight="600" fill="#45647a" text-anchor="middle">ms</text>
+<text x="51" y="206" font-size="24" font-weight="700" fill="#12304a" text-anchor="start">整段输入</text>
+<text x="51" y="405" font-size="24" font-weight="700" fill="#12304a" text-anchor="start">切成三块</text>
+<text x="69" y="261" font-size="24" font-weight="550" fill="#45647a" text-anchor="start">GPU 0</text>
+<rect x="245" y="225" width="858" height="53" fill="#e0e9f0" rx="6"/>
+<text x="69" y="329" font-size="24" font-weight="550" fill="#45647a" text-anchor="start">GPU 1</text>
+<rect x="245" y="293" width="858" height="53" fill="#e0e9f0" rx="6"/>
+<text x="69" y="464" font-size="24" font-weight="550" fill="#45647a" text-anchor="start">GPU 0</text>
+<rect x="245" y="428" width="858" height="53" fill="#e0e9f0" rx="6"/>
+<text x="69" y="532" font-size="24" font-weight="550" fill="#45647a" text-anchor="start">GPU 1</text>
+<rect x="245" y="496" width="858" height="53" fill="#e0e9f0" rx="6"/>
+<rect x="247" y="225" width="425" height="53" fill="#225BA7" rx="6"/>
+<text x="459.5" y="261" font-size="23" font-weight="600" fill="white" text-anchor="middle">第 1–12 个词元</text>
+<rect x="676" y="293" width="425" height="53" fill="#225BA7" rx="6"/>
+<text x="888.5" y="329" font-size="23" font-weight="600" fill="white" text-anchor="middle">第 1–12 个词元</text>
+<text x="459.5" y="329" font-size="22" font-weight="500" fill="#45647a" text-anchor="middle">等待前一阶段</text>
+<rect x="247" y="428" width="139" height="53" fill="#086c65" rx="6"/>
+<text x="316.5" y="464" font-size="23" font-weight="600" fill="white" text-anchor="middle">C1</text>
+<rect x="390" y="496" width="139" height="53" fill="#086c65" rx="6"/>
+<text x="459.5" y="532" font-size="23" font-weight="600" fill="white" text-anchor="middle">C1</text>
+<rect x="390" y="428" width="139" height="53" fill="#225BA7" rx="6"/>
+<text x="459.5" y="464" font-size="23" font-weight="600" fill="white" text-anchor="middle">C2</text>
+<rect x="533" y="496" width="139" height="53" fill="#225BA7" rx="6"/>
+<text x="602.5" y="532" font-size="23" font-weight="600" fill="white" text-anchor="middle">C2</text>
+<rect x="533" y="428" width="139" height="53" fill="#A14A08" rx="6"/>
+<text x="602.5" y="464" font-size="23" font-weight="600" fill="white" text-anchor="middle">C3</text>
+<rect x="676" y="496" width="139" height="53" fill="#A14A08" rx="6"/>
+<text x="745.5" y="532" font-size="23" font-weight="600" fill="white" text-anchor="middle">C3</text>
+<text x="316.5" y="532" font-size="22" font-weight="500" fill="#45647a" text-anchor="middle">等待</text>
+<path d="M 817 409 L 817 567" stroke="#086c65" stroke-width="3" fill="none"/>
+<text x="830" y="467" font-size="23" font-weight="650" fill="#086c65" text-anchor="start">8 ms 完成</text>
+<path d="M 1103 202 L 1103 362" stroke="#225BA7" stroke-width="3" fill="none"/>
+<text x="1094" y="209" font-size="22" font-weight="600" fill="#225BA7" text-anchor="end">12 ms 完成</text>
+<text x="245" y="593" font-size="23" font-weight="550" fill="#12304a" text-anchor="start">C1 位置 1–4　　　C2 位置 5–8　　　C3 位置 9–12</text>
+<rect x="35" y="625" width="1130" height="62" fill="#fff" rx="10"/>
+<text x="60" y="665" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">第 2–4 ms，GPU 0 已经能处理 C2。它只需要本地的历史 KV，无需等 C1 跑完后六层。</text>
+</svg>

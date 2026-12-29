@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="674" viewBox="0 0 1200 674" font-family="Noto Sans CJK SC, PingFang SC, sans-serif" role="img"><title>同一组 4 个权重，改用两把不同刻度的尺</title>
+<rect x="0" y="0" width="1200" height="674" fill="#F5F8FC" rx="20"/>
+<rect x="35" y="36" width="8" height="38" fill="#086c65" rx="3"/>
+<text x="63" y="67" font-size="33" font-weight="700" fill="#12304a" text-anchor="start">同一组 4 个权重，改用两把不同刻度的尺</text>
+<text x="60" y="113" font-size="23" font-weight="500" fill="#45647a" text-anchor="start">读法　先看各列的原值，再沿着该列比较整数编码和恢复的结果。</text>
+<rect x="36" y="140" width="1128" height="57" fill="#e4edf4" rx="10"/>
+<text x="60" y="174" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">原始权重 w</text>
+<text x="447.5" y="175" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">−1.2</text>
+<text x="642.5" y="175" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">0.2</text>
+<text x="837.5" y="175" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">1.1</text>
+<text x="1032.5" y="175" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">28</text>
+<text x="60" y="247" font-size="25" font-weight="700" fill="#12304a" text-anchor="start">整组用同一尺度</text>
+<rect x="350" y="211" width="778" height="54" fill="#FCE6D5" rx="10"/>
+<text x="739" y="247" font-size="24" font-weight="700" fill="#A14A08" text-anchor="middle">s = 28 ÷ 7 = 4</text>
+<text x="60" y="302" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">整数编码 q</text>
+<text x="447.5" y="303" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="642.5" y="303" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="837.5" y="303" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="1032.5" y="303" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">7</text>
+<text x="60" y="351" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">重建结果 s × q</text>
+<text x="447.5" y="352" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="642.5" y="352" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="837.5" y="352" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="1032.5" y="352" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">28</text>
+<path d="M 60 381 L 1140 381" stroke="#aec2d2" stroke-width="2" fill="none"/>
+<text x="60" y="440" font-size="25" font-weight="700" fill="#12304a" text-anchor="start">相邻两项一组</text>
+<rect x="350" y="404" width="385" height="54" fill="#D3F1E8" rx="10"/>
+<rect x="742" y="404" width="386" height="54" fill="#FCE6D5" rx="10"/>
+<text x="542" y="440" font-size="24" font-weight="700" fill="#086c65" text-anchor="middle">s = 1.2 ÷ 7 ≈ 0.1714</text>
+<text x="935" y="440" font-size="24" font-weight="700" fill="#A14A08" text-anchor="middle">s = 28 ÷ 7 = 4</text>
+<text x="60" y="497" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">整数编码 q</text>
+<text x="447.5" y="498" font-size="26" font-weight="700" fill="#086c65" text-anchor="middle">−7</text>
+<text x="642.5" y="498" font-size="26" font-weight="700" fill="#086c65" text-anchor="middle">1</text>
+<text x="837.5" y="498" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="1032.5" y="498" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">7</text>
+<text x="60" y="546" font-size="23" font-weight="600" fill="#12304a" text-anchor="start">重建结果 s × q</text>
+<text x="447.5" y="547" font-size="26" font-weight="700" fill="#086c65" text-anchor="middle">−1.2</text>
+<text x="642.5" y="547" font-size="26" font-weight="700" fill="#086c65" text-anchor="middle">≈ 0.1714</text>
+<text x="837.5" y="547" font-size="26" font-weight="700" fill="#A14A08" text-anchor="middle">0</text>
+<text x="1032.5" y="547" font-size="26" font-weight="700" fill="#12304a" text-anchor="middle">28</text>
+<path d="M 739 466 L 739 560" stroke="#aec2d2" stroke-width="2" fill="none"/>
+<rect x="35" y="586" width="1130" height="62" fill="#fff" rx="10"/>
+<text x="61" y="625" font-size="24" font-weight="600" fill="#12304a" text-anchor="start">左组的两项重新有了区别。右组的 1.1 仍不到半格，因此依然变成 0。</text>
+</svg>
